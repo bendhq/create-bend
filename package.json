@@ -1,0 +1,30 @@
+{
+  "name": "create-bend",
+  "version": "0.1.0",
+  "description": "One-command starter for Bend - run `npm create bend@latest`.",
+  "type": "module",
+  "author": "Dhiraj",
+  "bin": {
+    "create-bend": "bin/create-bend.js"
+  },
+  "keywords": [
+    "bend",
+    "create-bend",
+    "scaffold",
+    "backend",
+    "generator",
+    "cli"
+  ],
+  "engines": {
+    "node": "^20.19.0 || >=22.12.0"
+  },
+  "dependencies": {
+    "bend": "^1.0.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bendhq/create-bend"
+  },
+  "homepage": "https://github.com/bendhq/create-bend#readme"
+}
